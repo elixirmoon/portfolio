@@ -28,6 +28,9 @@ export const PORTFOLIO = {
   linkedinHandle: "larailamaran",
   instagram: "https://www.instagram.com/larailamaran/",
   instagramHandle: "larailamaran",
+  discord: "https://discord.com/users/1576659002664820908",
+  discordId: "1576659002664820908",
+  discordHandle: "elixir.moon",
 
   skills: [
     {
